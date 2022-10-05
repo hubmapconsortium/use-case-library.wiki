@@ -12,7 +12,7 @@ Personas were originally stored in the discussions section of the [portal-ui git
 # HuBMAP Personas
 
 ## Computational Biologist
-**Description**
+### Description
 
 ### Needs/Wants
 
