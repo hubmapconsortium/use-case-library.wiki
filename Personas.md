@@ -29,13 +29,11 @@ Personas were originally stored in the discussions section of the [portal-ui git
 ### Needs/Wants
 
 
-## Educator
+## Educator/Learner
 ### Description
+Uses data with the goal of teaching or learning. While this role can span the other personas, its primary focus is on gathering content for teaching or learning purposes.
 
 ### Needs/Wants
-
-
-## Learner 
-### Description
-
-### Needs/Wants
+* Need to have access to high-quality data for learning about the human body from systems down to subcellular level, both through visuals and metadata.
+* Need to have access to high-quality data in order to run experiments, in some cases ones that would not be possible without access to the data because there is no other reliable source, i.e., they do not have ready access compared to other users.
+* Need access to the data for the purpose of demonstration or as a reference.
