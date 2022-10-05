@@ -1,1 +1,1 @@
-Welcome to the use-case-library wiki!
+The HuBMAP Use Case Library provides a list of high-level summaries that capture HuBMAP objectives. Please use the READ-ME to understand how to navigate and use this github repo. This wiki contains the general understanding of use cases and the HuBMAP personas that are used to filter the use cases. 
