@@ -25,9 +25,13 @@ Personas were originally stored in the discussions section of the [portal-ui git
 
 ## Data Contributor
 ### Description
+Provides others with high-quality standards based data.and ensures data meets standards for sharing with others.
 
 ### Needs/Wants
-
+* Need to submit data and get it easily implemented into the ontology/CCF.
+* Need to submit data and get it easily placed on a representative organ so that its location mirrors where the sample came from.
+* Need to have standards for metadata and file format for submitting data; as well as helping to shape standards and to enforce them at the data generation level.
+* Need to be able to download data sets from site and use in local tools for validation of process.
 
 ## Educator/Learner
 ### Description
