@@ -10,18 +10,25 @@ Personas were originally stored in the discussions section of the [portal-ui git
 * [HuBMAP 2022 Kick-Off Meeting Breakout Session](https://docs.google.com/presentation/d/16Yrs1G--MMXXR_J_3enxJY89kixlCXJ5/edit#slide=id.p3)
 
 # HuBMAP Personas
+## Experimental Biologist
+### Description
+
+### Assumptions
+* 
+
+### Needs/Wants
 
 ## Computational Biologist
 ### Description
 
 ### Needs/Wants
 
-
-## Experimental Biologist
+## Clinician
 ### Description
+Uses data to understand the context of their system speciality and to validate patient diagnosis and/or treatments. 
 
 ### Needs/Wants
-
+* 
 
 ## Data Contributor
 ### Description
@@ -33,11 +40,16 @@ Provides others with high-quality standards based data.and ensures data meets st
 * Need to have standards for metadata and file format for submitting data; as well as helping to shape standards and to enforce them at the data generation level.
 * Need to be able to download data sets from site and use in local tools for validation of process.
 
-## Educator/Learner
+## Educator
 ### Description
-Uses data with the goal of teaching or learning. While this role can span the other personas, its primary focus is on gathering content for teaching or learning purposes.
+Uses data with the goal of teaching or presenting data. While this role can span the other personas, its primary focus is on gathering content for teaching purposes.
 
 ### Needs/Wants
 * Need to have access to high-quality data for learning about the human body from systems down to subcellular level, both through visuals and metadata.
 * Need to have access to high-quality data in order to run experiments, in some cases ones that would not be possible without access to the data because there is no other reliable source, i.e., they do not have ready access compared to other users.
 * Need access to the data for the purpose of demonstration or as a reference.
+
+## Student
+### Description
+
+### Needs/Wants
