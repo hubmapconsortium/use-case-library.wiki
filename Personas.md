@@ -12,16 +12,33 @@ Personas were originally stored in the discussions section of the [portal-ui git
 # HuBMAP Personas
 ## Experimental Biologist
 ### Description
+Uses data to conduct physical experiments on a specific tissue type.
 
 ### Assumptions
-* 
+* Does not necessarily have the computational analysis skills as a computational biologist.
+* Could also be a computational biologist. 
 
 ### Needs/Wants
+* Need to easily find normal tissue or cellular data to compare against local samples.
+* Need to easily download data for use in local tools for analysis or to use HuBMAP’s analysis tools.
+* Need to work with the data to generate hypotheses for scientific research to meet grant requirements or for publication.
+* Need 3D models and 2D samples to understand cellular level interactions.
+* Need to be able to enable/disable technologies used on samples to see cell interactions and structures.
+
 
 ## Computational Biologist
 ### Description
+Uses data to conduct computational analysis.
+
+### Assumptions
+* Does have computational analysis skills (e.g. Python, Matlab, R, etc.)
 
 ### Needs/Wants
+* Need to easily find normal tissue or cellular data to compare against local samples.
+* Need to easily download data for use in local tools for analysis or to use HuBMAP’s analysis tools.
+* Need to work with the data to generate hypotheses for scientific research to meet grant requirements or for publication.
+* Need 3D models and 2D samples to understand cellular level interactions.
+* Need to be able to enable/disable technologies used on samples to see cell interactions and structures.
 
 ## Clinician
 ### Description
@@ -51,5 +68,9 @@ Uses data with the goal of teaching or presenting data. While this role can span
 
 ## Student
 ### Description
+Uses data for learning about molecular or cellular information of a specific tissue type on a more general/broader perspective. Primary focus is not for research purposes, but for understanding more about a certain tissue. Could be using data for presentation purposes. 
 
 ### Needs/Wants
+* Need to have access to high-quality data for learning about the human body from systems down to subcellular level, both through visuals and metadata.
+* Need to have access to high-quality data in order to run experiments, in some cases ones that would not be possible without access to the data because there is no other reliable source, i.e., they do not have ready access compared to other users.
+* Need access to the data for the purpose of demonstration or as a reference.
