@@ -40,12 +40,12 @@ Uses data to conduct computational analysis.
 * Need 3D models and 2D samples to understand cellular level interactions.
 * Need to be able to enable/disable technologies used on samples to see cell interactions and structures.
 
-## Clinician
+## Clinical Researcher
 ### Description
 Uses data to understand the context of their system speciality and to validate patient diagnosis and/or treatments. 
 
 ### Needs/Wants
-* 
+* TODO: ask clinical researchers for input
 
 ## Data Contributor
 ### Description
