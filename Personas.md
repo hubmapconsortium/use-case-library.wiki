@@ -42,10 +42,11 @@ Uses data to conduct computational analysis.
 
 ## Clinical Researcher
 ### Description
-Uses data to understand the context of their system speciality and to validate patient diagnosis and/or treatments. 
+Uses data to understand the context of their system speciality and to validate patient diagnosis and/or treatments. This user understands biology, and is comfortable with point and click interfaces. However, they do not understand command line or know any programming languages [NIH-CFDE].  
 
 ### Needs/Wants
-* TODO: ask clinical researchers for input
+* Need to interact with the data using a web browser/spreadsheets and expect data to be in a human-readable format.
+* May need to turn human-readable formatted data into a format that can be used by data scientists collaborators/colleagues.
 
 ## Data Contributor
 ### Description
