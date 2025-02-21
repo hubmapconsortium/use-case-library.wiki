@@ -5,9 +5,11 @@ Personas are representations of users whose goals and characteristics represent 
 Current HuBMAP personas were developed using past work related to general user research including: user interviews focusing on persona development, workshops and other related works. 
 
 ## Past Work
-Personas were originally stored in the discussions section of the [portal-ui github repo](https://github.com/hubmapconsortium/portal-ui/discussions/categories/personas). They are now located here as there was a need to create a separate repo to track HuBMAP use cases. HuBMAP-related work that involved in persona development includes:
+Personas were originally stored in the discussions section of the [portal-ui github repo](https://github.com/hubmapconsortium/portal-ui/discussions/categories/personas). They are now located here as there was a need to create a separate repo to track HuBMAP use cases. HuBMAP-related work and other works that helped shape our personas includes:
 * [IU Persona Development](https://docs.google.com/document/d/1-nqvO81TQOO0Pod0SW1KMCd4i72IaW0EaGcQ3c4KxSc/edit#heading=h.rux5r4fr03tu)
 * [HuBMAP 2022 Kick-Off Meeting Breakout Session](https://docs.google.com/presentation/d/16Yrs1G--MMXXR_J_3enxJY89kixlCXJ5/edit#slide=id.p3)
+* [NIH Common Fund Data Ecosystem (CFDE)](https://github.com/nih-cfde/use-case-library-build/tree/latest/library)
+* [Kidney Precision Medicine Project (KPMP)](https://www.kpmp.org/software-development)
 
 # HuBMAP Personas
 ## Experimental Biologist
